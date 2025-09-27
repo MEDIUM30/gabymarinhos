@@ -1,0 +1,115 @@
+:root {
+  --amarelo: #fff3b0;
+  --azul: #a7c5eb;
+  --rosa: #f9c6d3;
+  --escuro: #2f2f2f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: var(--azul);
+  color: var(--escuro);
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+header {
+  background: var(--amarelo);
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 2em;
+  color: var(--escuro);
+}
+
+header p {
+  font-style: italic;
+  color: #555;
+}
+
+.fav {
+  background: var(--rosa);
+  margin-bottom: 25px;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.fav h2 {
+  margin-bottom: 10px;
+}
+
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.card {
+  width: 160px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card p {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+button {
+  background-color: var(--azul);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  margin-top: 15px;
+}
+
+button:hover {
+  background-color: var(--rosa);
+  color: var(--escuro);
+}
+
+footer {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+@media (max-width: 600px) {
+  .card {
+    width: 100%;
+  }
+
+  header h1 {
+    font-size: 1.5em;
+  }
+}
